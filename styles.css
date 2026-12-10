@@ -503,7 +503,7 @@ h3 {
   max-width: 480px;
   margin-bottom: 22px;
   color: #a6b0a5;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
 }
 
@@ -525,7 +525,7 @@ h3 {
   max-width: 480px;
   margin: 0;
   color: #c0c8b9;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.75;
 }
 
@@ -834,7 +834,8 @@ h3 {
 
   #preview-frame[data-view="desktop"] .card-description {
     margin-bottom: 14px;
-    line-height: 1.65;
+    font-size: 14px;
+    line-height: 1.6;
   }
 
   #preview-frame[data-view="desktop"] .card-finance {
@@ -842,7 +843,7 @@ h3 {
   }
 
   #preview-frame[data-view="desktop"] .finance-description {
-    font-size: 10px;
+    font-size: 12px;
     line-height: 1.6;
   }
 
